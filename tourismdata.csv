@@ -1,0 +1,1001 @@
+location,month,visitors,entry_fee,weather_condition
+Niagara Falls,October,,30.0,Warm
+Niagara Falls,August,158537.0,,Warm
+Blue Lagoon,April,109356.0,40.0,Humid
+Mount Fuji,November,,5.0,Humid
+Banff National Park,September,17337.0,,Rainy
+Colosseum,November,120323.0,0.0,Rainy
+Petra,November,149672.0,0.0,Hot
+Yellowstone Park,November,230443.0,15.0,Humid
+Machu Picchu,July,21572.0,15.0,Humid
+Serengeti Reserve,May,15005.0,20.0,Cool
+Machu Picchu,November,151323.0,10.0,Rainy
+Christ the Redeemer,April,201515.0,,Cool
+Banff National Park,August,160071.0,0.0,Mild
+Colosseum,August,100379.0,0.0,Cool
+Great Wall,September,240594.0,20.0,Cold
+Grand Canyon,January,210517.0,25.0,Cold
+Eiffel Tower,January,230554.0,25.0,Cool
+Santorini Island,December,58926.0,0.0,Rainy
+Mount Fuji,July,168214.0,15.0,Hot
+Chichen Itza,June,207080.0,30.0,Cool
+Banff National Park,November,187275.0,25.0,Hot
+Mount Fuji,April,149444.0,25.0,Warm
+Angkor Wat,June,81713.0,40.0,Warm
+Eiffel Tower,May,10801.0,0.0,Cold
+Banff National Park,March,47789.0,25.0,Warm
+Mount Fuji,January,187599.0,5.0,Hot
+Chichen Itza,April,173549.0,15.0,Hot
+Banff National Park,February,75123.0,0.0,Warm
+Serengeti Reserve,May,,,Cold
+Christ the Redeemer,November,44725.0,20.0,Rainy
+Machu Picchu,April,8580.0,40.0,Humid
+Christ the Redeemer,September,49191.0,30.0,Mild
+Sydney Opera House,April,23342.0,40.0,Warm
+Acropolis,June,129044.0,15.0,Rainy
+Sydney Opera House,July,174540.0,,Humid
+Colosseum,March,181901.0,10.0,Mild
+Yellowstone Park,January,,40.0,Warm
+Acropolis,March,119009.0,30.0,Warm
+Colosseum,November,246784.0,25.0,Hot
+Angkor Wat,October,165228.0,,Humid
+Banff National Park,June,161854.0,15.0,Hot
+Acropolis,December,118149.0,20.0,Mild
+Yellowstone Park,January,141637.0,10.0,Hot
+Santorini Island,August,128824.0,0.0,Mild
+Grand Canyon,July,137104.0,,Hot
+Blue Lagoon,September,10932.0,0.0,Hot
+Serengeti Reserve,September,,25.0,Cold
+Blue Lagoon,October,175990.0,5.0,Warm
+Yellowstone Park,June,,40.0,Hot
+Colosseum,December,65199.0,,Hot
+Machu Picchu,March,236296.0,10.0,Cold
+Petra,November,187559.0,25.0,Hot
+Yellowstone Park,May,134268.0,15.0,Hot
+Acropolis,May,20850.0,20.0,Warm
+Yellowstone Park,March,128340.0,20.0,Mild
+Great Wall,September,43277.0,25.0,Rainy
+Mount Fuji,March,213393.0,5.0,Hot
+Blue Lagoon,April,225787.0,30.0,Mild
+Christ the Redeemer,August,198748.0,30.0,Warm
+Petra,November,72789.0,0.0,Hot
+Angkor Wat,November,214477.0,25.0,Humid
+Serengeti Reserve,January,158282.0,,Hot
+Serengeti Reserve,April,147919.0,0.0,Humid
+Eiffel Tower,July,175702.0,10.0,Hot
+Machu Picchu,December,43068.0,30.0,Humid
+Yellowstone Park,June,149045.0,10.0,Hot
+Sydney Opera House,February,229351.0,20.0,Mild
+Machu Picchu,March,62065.0,10.0,Hot
+Table Mountain,November,,,Cold
+Acropolis,June,,15.0,Hot
+Colosseum,November,,,Mild
+Angkor Wat,March,68524.0,,Hot
+Eiffel Tower,July,150370.0,15.0,Humid
+Table Mountain,October,219181.0,25.0,Cool
+Christ the Redeemer,October,25800.0,10.0,Cool
+Machu Picchu,November,16816.0,40.0,Cold
+Acropolis,January,17760.0,15.0,Warm
+Niagara Falls,September,39051.0,40.0,Hot
+Machu Picchu,July,9559.0,30.0,Humid
+Mount Fuji,April,245953.0,20.0,Cool
+Serengeti Reserve,December,229289.0,20.0,Mild
+Acropolis,July,18737.0,,Warm
+Santorini Island,September,224897.0,40.0,Rainy
+Niagara Falls,December,242456.0,20.0,Cool
+Table Mountain,July,51483.0,,Mild
+Machu Picchu,February,121561.0,0.0,Hot
+Grand Canyon,December,115022.0,30.0,Humid
+Colosseum,August,176830.0,20.0,Cool
+Yellowstone Park,February,44347.0,,Humid
+Taj Mahal,August,,25.0,Humid
+Angkor Wat,April,243184.0,,Mild
+Taj Mahal,February,161123.0,25.0,Humid
+Angkor Wat,November,7182.0,25.0,Rainy
+Great Wall,July,177565.0,5.0,Rainy
+Niagara Falls,August,110388.0,,Humid
+Great Wall,August,137600.0,5.0,Cool
+Chichen Itza,December,11068.0,15.0,Warm
+Machu Picchu,June,65132.0,,Humid
+Blue Lagoon,November,107778.0,40.0,Warm
+Machu Picchu,August,93948.0,,Cold
+Eiffel Tower,April,198712.0,20.0,Hot
+Petra,November,178869.0,10.0,Cold
+Petra,April,19219.0,30.0,Warm
+Angkor Wat,April,153843.0,30.0,Cool
+Petra,February,44993.0,,Warm
+Serengeti Reserve,March,98262.0,5.0,Cool
+Colosseum,February,229637.0,5.0,Cool
+Christ the Redeemer,August,100349.0,25.0,Warm
+Machu Picchu,January,71185.0,5.0,Cool
+Angkor Wat,September,111918.0,25.0,Humid
+Banff National Park,August,,0.0,Warm
+Petra,May,47210.0,10.0,Mild
+Great Wall,June,7643.0,40.0,Hot
+Christ the Redeemer,December,81210.0,20.0,Rainy
+Great Wall,December,86916.0,0.0,Hot
+Colosseum,May,62448.0,5.0,Mild
+Angkor Wat,February,5225.0,25.0,Humid
+Niagara Falls,September,214321.0,30.0,Hot
+Niagara Falls,June,30160.0,25.0,Rainy
+Mount Fuji,December,245021.0,15.0,Humid
+Niagara Falls,October,94814.0,0.0,Hot
+Acropolis,April,28487.0,0.0,Mild
+Grand Canyon,December,54839.0,0.0,Rainy
+Grand Canyon,June,246808.0,10.0,Humid
+Blue Lagoon,April,218121.0,20.0,Cold
+Blue Lagoon,November,75819.0,20.0,Cool
+Angkor Wat,May,89127.0,,Cool
+Mount Fuji,July,207968.0,,Warm
+Banff National Park,June,115641.0,10.0,Warm
+Colosseum,February,204457.0,,Cool
+Petra,July,34986.0,5.0,Cold
+Colosseum,April,66154.0,40.0,Cold
+Santorini Island,September,157568.0,40.0,Humid
+Colosseum,March,90189.0,5.0,Warm
+Serengeti Reserve,April,,25.0,Cool
+Colosseum,December,157808.0,0.0,Warm
+Sydney Opera House,July,,15.0,Cool
+Mount Fuji,November,77103.0,0.0,Rainy
+Table Mountain,January,195963.0,10.0,Mild
+Niagara Falls,November,216738.0,10.0,Cold
+Santorini Island,January,28364.0,20.0,Rainy
+Banff National Park,July,100458.0,30.0,Cold
+Table Mountain,February,227618.0,10.0,Rainy
+Serengeti Reserve,March,167954.0,15.0,Cold
+Serengeti Reserve,September,121338.0,10.0,Rainy
+Sydney Opera House,November,122793.0,15.0,Humid
+Taj Mahal,December,234704.0,30.0,Humid
+Christ the Redeemer,July,208606.0,20.0,Mild
+Colosseum,September,245218.0,30.0,Humid
+Grand Canyon,February,32701.0,0.0,Humid
+Colosseum,October,58624.0,0.0,Hot
+Blue Lagoon,December,152107.0,40.0,Warm
+Grand Canyon,October,63387.0,0.0,Hot
+Banff National Park,December,,15.0,Rainy
+Angkor Wat,March,181790.0,40.0,Mild
+Chichen Itza,January,,0.0,Cold
+Taj Mahal,December,24808.0,,Humid
+Petra,July,220169.0,5.0,Hot
+Angkor Wat,March,111747.0,5.0,Warm
+Machu Picchu,November,6369.0,10.0,Warm
+Christ the Redeemer,November,92952.0,0.0,Rainy
+Niagara Falls,September,213617.0,10.0,Rainy
+Acropolis,May,54726.0,10.0,Cold
+Sydney Opera House,September,96124.0,20.0,Cold
+Niagara Falls,October,18991.0,0.0,Mild
+Chichen Itza,October,69953.0,25.0,Rainy
+Machu Picchu,December,,20.0,Hot
+Grand Canyon,May,248331.0,20.0,Cold
+Petra,February,90274.0,25.0,Rainy
+Eiffel Tower,October,65250.0,20.0,Hot
+Christ the Redeemer,September,185783.0,10.0,Mild
+Colosseum,July,201994.0,5.0,Cold
+Taj Mahal,September,,0.0,Mild
+Great Wall,February,31163.0,40.0,Cold
+Banff National Park,August,13293.0,25.0,Rainy
+Taj Mahal,June,209730.0,5.0,Warm
+Mount Fuji,April,96717.0,5.0,Cool
+Niagara Falls,December,,5.0,Hot
+Petra,June,154921.0,5.0,Warm
+Acropolis,March,136080.0,15.0,Cool
+Acropolis,March,,30.0,Rainy
+Mount Fuji,June,19051.0,0.0,Cold
+Great Wall,May,248339.0,15.0,Rainy
+Mount Fuji,February,135072.0,10.0,Warm
+Sydney Opera House,March,203882.0,5.0,Warm
+Santorini Island,December,125592.0,20.0,Cold
+Table Mountain,November,73858.0,30.0,Rainy
+Eiffel Tower,July,,10.0,Mild
+Sydney Opera House,August,181731.0,0.0,Hot
+Taj Mahal,March,232486.0,,Humid
+Table Mountain,April,40587.0,5.0,Mild
+Table Mountain,May,226060.0,20.0,Hot
+Mount Fuji,October,123092.0,20.0,Hot
+Eiffel Tower,November,168521.0,30.0,Cool
+Eiffel Tower,September,,40.0,Cool
+Grand Canyon,November,156649.0,30.0,Cool
+Great Wall,January,183477.0,15.0,Rainy
+Banff National Park,November,15360.0,40.0,Cool
+Santorini Island,September,182490.0,25.0,Cool
+Acropolis,October,185497.0,0.0,Hot
+Yellowstone Park,November,237551.0,0.0,Mild
+Acropolis,April,190489.0,0.0,Humid
+Petra,February,86564.0,30.0,Mild
+Grand Canyon,September,157820.0,,Humid
+Chichen Itza,January,,15.0,Warm
+Blue Lagoon,August,37685.0,0.0,Warm
+Table Mountain,December,28532.0,30.0,Rainy
+Eiffel Tower,July,133338.0,20.0,Cool
+Niagara Falls,December,122842.0,25.0,Warm
+Chichen Itza,February,165096.0,40.0,Humid
+Petra,February,243515.0,10.0,Warm
+Great Wall,May,,30.0,Warm
+Great Wall,December,61638.0,40.0,Hot
+Angkor Wat,July,144965.0,40.0,Cool
+Table Mountain,February,,40.0,Mild
+Chichen Itza,November,183428.0,15.0,Warm
+Banff National Park,July,60125.0,0.0,Hot
+Taj Mahal,November,29254.0,15.0,Warm
+Colosseum,September,48970.0,0.0,Warm
+Great Wall,August,242004.0,5.0,Rainy
+Niagara Falls,May,165327.0,20.0,Cool
+Santorini Island,December,246855.0,,Warm
+Petra,November,124256.0,20.0,Hot
+Great Wall,July,50578.0,10.0,Humid
+Grand Canyon,July,229098.0,5.0,Warm
+Great Wall,November,211183.0,20.0,Humid
+Great Wall,January,119873.0,25.0,Rainy
+Machu Picchu,November,199175.0,0.0,Cool
+Christ the Redeemer,August,126838.0,25.0,Mild
+Serengeti Reserve,August,41319.0,0.0,Rainy
+Eiffel Tower,May,201894.0,20.0,Cool
+Serengeti Reserve,October,230434.0,10.0,Cool
+Santorini Island,August,,5.0,Humid
+Eiffel Tower,March,52330.0,0.0,Warm
+Angkor Wat,June,,10.0,Mild
+Table Mountain,February,137284.0,0.0,Rainy
+Chichen Itza,May,222068.0,0.0,Hot
+Great Wall,February,8410.0,20.0,Hot
+Chichen Itza,June,,10.0,Cool
+Sydney Opera House,March,180282.0,0.0,Rainy
+Petra,December,116047.0,5.0,Warm
+Taj Mahal,December,13184.0,5.0,Cool
+Yellowstone Park,May,146225.0,0.0,Rainy
+Serengeti Reserve,July,66333.0,15.0,Rainy
+Table Mountain,April,209495.0,5.0,Warm
+Sydney Opera House,October,79128.0,0.0,Mild
+Table Mountain,January,17361.0,,Rainy
+Eiffel Tower,May,80476.0,25.0,Rainy
+Taj Mahal,September,235209.0,0.0,Mild
+Grand Canyon,January,243950.0,0.0,Mild
+Table Mountain,October,214940.0,30.0,Warm
+Blue Lagoon,January,203757.0,40.0,Warm
+Mount Fuji,November,175121.0,5.0,Cold
+Table Mountain,February,,20.0,Cool
+Table Mountain,August,216968.0,30.0,Cool
+Serengeti Reserve,July,220493.0,20.0,Humid
+Mount Fuji,March,163461.0,5.0,Cold
+Serengeti Reserve,December,29280.0,15.0,Cold
+Christ the Redeemer,June,190928.0,30.0,Rainy
+Niagara Falls,June,71548.0,5.0,Hot
+Mount Fuji,May,,10.0,Mild
+Banff National Park,August,173995.0,15.0,Hot
+Table Mountain,February,85345.0,0.0,Hot
+Santorini Island,May,173905.0,0.0,Rainy
+Colosseum,January,23464.0,0.0,Rainy
+Christ the Redeemer,August,222161.0,30.0,Humid
+Colosseum,May,26935.0,10.0,Humid
+Blue Lagoon,May,15854.0,40.0,Cold
+Great Wall,December,86158.0,40.0,Hot
+Sydney Opera House,July,173287.0,25.0,Hot
+Acropolis,September,59555.0,40.0,Hot
+Taj Mahal,March,120623.0,,Hot
+Eiffel Tower,September,87395.0,,Mild
+Yellowstone Park,October,245592.0,15.0,Rainy
+Yellowstone Park,October,172514.0,0.0,Cool
+Yellowstone Park,October,57997.0,5.0,Hot
+Chichen Itza,November,111413.0,25.0,Hot
+Great Wall,July,110471.0,0.0,Hot
+Machu Picchu,November,9093.0,0.0,Cool
+Banff National Park,August,128774.0,25.0,Warm
+Santorini Island,November,153575.0,10.0,Mild
+Great Wall,November,172341.0,,Cold
+Niagara Falls,July,128452.0,20.0,Warm
+Niagara Falls,June,63771.0,20.0,Cold
+Table Mountain,October,,15.0,Humid
+Sydney Opera House,February,70556.0,15.0,Cold
+Angkor Wat,July,236897.0,40.0,Cold
+Acropolis,August,27766.0,30.0,Cool
+Grand Canyon,June,34616.0,5.0,Rainy
+Eiffel Tower,November,131812.0,,Rainy
+Yellowstone Park,October,196542.0,,Cool
+Taj Mahal,October,110983.0,0.0,Cool
+Mount Fuji,February,159837.0,20.0,Rainy
+Taj Mahal,December,234329.0,20.0,Humid
+Acropolis,November,175715.0,0.0,Warm
+Yellowstone Park,April,147278.0,0.0,Humid
+Acropolis,September,117183.0,25.0,Cool
+Taj Mahal,December,58878.0,5.0,Mild
+Serengeti Reserve,March,226541.0,20.0,Cool
+Serengeti Reserve,January,227089.0,,Rainy
+Banff National Park,April,108652.0,25.0,Mild
+Angkor Wat,August,40301.0,40.0,Hot
+Santorini Island,July,153806.0,,Cool
+Sydney Opera House,May,29228.0,,Cold
+Niagara Falls,October,41048.0,30.0,Warm
+Chichen Itza,November,67842.0,0.0,Mild
+Angkor Wat,July,22285.0,15.0,Mild
+Petra,March,20054.0,40.0,Rainy
+Petra,June,30263.0,20.0,Cold
+Grand Canyon,June,65912.0,10.0,Hot
+Blue Lagoon,February,39139.0,0.0,Mild
+Machu Picchu,September,193065.0,40.0,Humid
+Eiffel Tower,July,82416.0,15.0,Warm
+Taj Mahal,July,112835.0,25.0,Cool
+Christ the Redeemer,May,23724.0,0.0,Warm
+Banff National Park,July,225412.0,20.0,Warm
+Banff National Park,March,38427.0,40.0,Rainy
+Acropolis,April,144332.0,15.0,Humid
+Yellowstone Park,November,212201.0,0.0,Rainy
+Christ the Redeemer,July,193769.0,10.0,Cold
+Eiffel Tower,December,102494.0,0.0,Cool
+Banff National Park,May,35783.0,20.0,Warm
+Table Mountain,March,198335.0,10.0,Humid
+Table Mountain,January,98194.0,20.0,Cold
+Sydney Opera House,September,173301.0,15.0,Cold
+Eiffel Tower,November,244987.0,0.0,Cold
+Acropolis,April,241812.0,40.0,Cool
+Taj Mahal,August,241894.0,0.0,Humid
+Santorini Island,July,85915.0,,Rainy
+Machu Picchu,November,144209.0,20.0,Cold
+Yellowstone Park,July,86122.0,5.0,Cold
+Angkor Wat,September,62582.0,5.0,Mild
+Eiffel Tower,August,53013.0,30.0,Warm
+Grand Canyon,February,149039.0,10.0,Mild
+Niagara Falls,January,237481.0,0.0,Cold
+Sydney Opera House,August,123963.0,,Cold
+Mount Fuji,October,158488.0,5.0,Rainy
+Banff National Park,January,245413.0,5.0,Cool
+Mount Fuji,October,175716.0,40.0,Mild
+Grand Canyon,November,122786.0,20.0,Cool
+Serengeti Reserve,April,222716.0,15.0,Hot
+Mount Fuji,July,171560.0,30.0,Rainy
+Colosseum,September,113217.0,0.0,Mild
+Niagara Falls,June,,10.0,Hot
+Yellowstone Park,May,152090.0,,Cool
+Sydney Opera House,August,178454.0,10.0,Mild
+Acropolis,September,101493.0,40.0,Rainy
+Chichen Itza,October,,,Cool
+Santorini Island,June,138254.0,30.0,Mild
+Angkor Wat,December,234436.0,15.0,Humid
+Taj Mahal,September,61301.0,0.0,Hot
+Santorini Island,May,120539.0,20.0,Humid
+Chichen Itza,March,8241.0,,Mild
+Colosseum,December,157324.0,10.0,Cold
+Taj Mahal,May,113856.0,5.0,Rainy
+Petra,August,217415.0,20.0,Mild
+Serengeti Reserve,July,80119.0,,Humid
+Blue Lagoon,July,92354.0,25.0,Rainy
+Sydney Opera House,March,164330.0,30.0,Hot
+Sydney Opera House,September,243149.0,0.0,Cold
+Colosseum,September,223655.0,5.0,Cold
+Serengeti Reserve,October,233864.0,30.0,Rainy
+Sydney Opera House,July,74265.0,10.0,Rainy
+Banff National Park,February,238093.0,0.0,Cold
+Sydney Opera House,May,,20.0,Hot
+Serengeti Reserve,January,225477.0,40.0,Warm
+Petra,September,96551.0,0.0,Humid
+Sydney Opera House,December,32159.0,30.0,Humid
+Mount Fuji,June,202896.0,0.0,Mild
+Eiffel Tower,August,46937.0,15.0,Humid
+Eiffel Tower,April,184739.0,30.0,Mild
+Chichen Itza,October,236468.0,20.0,Hot
+Petra,July,59246.0,25.0,Cold
+Serengeti Reserve,April,87684.0,5.0,Cold
+Eiffel Tower,January,,5.0,Mild
+Colosseum,April,70533.0,20.0,Mild
+Yellowstone Park,September,226030.0,25.0,Rainy
+Colosseum,January,15551.0,20.0,Rainy
+Christ the Redeemer,April,191822.0,0.0,Rainy
+Yellowstone Park,October,26662.0,0.0,Humid
+Acropolis,February,92597.0,,Humid
+Blue Lagoon,September,184964.0,15.0,Mild
+Acropolis,February,226411.0,30.0,Mild
+Blue Lagoon,May,112523.0,10.0,Hot
+Christ the Redeemer,November,246921.0,0.0,Hot
+Grand Canyon,August,87670.0,,Hot
+Petra,August,140782.0,25.0,Rainy
+Table Mountain,December,73553.0,0.0,Cold
+Serengeti Reserve,March,249919.0,40.0,Humid
+Santorini Island,March,,15.0,Humid
+Blue Lagoon,February,159622.0,40.0,Hot
+Table Mountain,November,171452.0,0.0,Cold
+Machu Picchu,September,,10.0,Humid
+Great Wall,January,219329.0,30.0,Cold
+Chichen Itza,May,162292.0,20.0,Mild
+Santorini Island,November,237097.0,30.0,Warm
+Eiffel Tower,July,137905.0,10.0,Cold
+Taj Mahal,November,165269.0,0.0,Cool
+Banff National Park,November,34454.0,15.0,Humid
+Eiffel Tower,May,113912.0,0.0,Rainy
+Santorini Island,July,138706.0,20.0,Cool
+Chichen Itza,November,103155.0,25.0,Rainy
+Banff National Park,July,118232.0,40.0,Warm
+Grand Canyon,July,66531.0,0.0,Rainy
+Angkor Wat,December,79532.0,,Cold
+Sydney Opera House,October,175961.0,40.0,Mild
+Chichen Itza,March,,15.0,Cold
+Petra,March,163393.0,15.0,Rainy
+Acropolis,December,7880.0,20.0,Mild
+Yellowstone Park,November,,10.0,Cool
+Machu Picchu,November,126008.0,,Warm
+Machu Picchu,April,139356.0,10.0,Cool
+Niagara Falls,July,222264.0,0.0,Cold
+Santorini Island,September,105389.0,10.0,Cold
+Niagara Falls,August,89639.0,0.0,Hot
+Colosseum,November,143857.0,30.0,Hot
+Serengeti Reserve,January,92902.0,15.0,Cool
+Niagara Falls,January,55806.0,10.0,Rainy
+Angkor Wat,June,,10.0,Cold
+Christ the Redeemer,June,160465.0,20.0,Rainy
+Niagara Falls,August,176698.0,0.0,Cold
+Santorini Island,December,24644.0,40.0,Mild
+Santorini Island,September,176853.0,40.0,Warm
+Blue Lagoon,August,7930.0,5.0,Rainy
+Eiffel Tower,September,147111.0,40.0,Cool
+Angkor Wat,August,74924.0,10.0,Humid
+Angkor Wat,January,247189.0,20.0,Rainy
+Great Wall,January,80939.0,30.0,Hot
+Christ the Redeemer,January,196345.0,0.0,Rainy
+Sydney Opera House,March,97249.0,,Cool
+Eiffel Tower,April,89898.0,30.0,Mild
+Blue Lagoon,January,,40.0,Rainy
+Taj Mahal,March,209465.0,20.0,Mild
+Banff National Park,December,23916.0,20.0,Cool
+Petra,July,170924.0,40.0,Cool
+Eiffel Tower,June,16615.0,0.0,Humid
+Mount Fuji,May,94685.0,25.0,Cool
+Santorini Island,August,13208.0,5.0,Mild
+Chichen Itza,February,202590.0,20.0,Hot
+Mount Fuji,July,33719.0,25.0,Cool
+Blue Lagoon,November,123758.0,15.0,Rainy
+Great Wall,August,43576.0,20.0,Cold
+Niagara Falls,July,137757.0,5.0,Hot
+Christ the Redeemer,October,75741.0,5.0,Humid
+Angkor Wat,July,147027.0,5.0,Humid
+Taj Mahal,September,246049.0,,Cold
+Yellowstone Park,March,94781.0,25.0,Hot
+Great Wall,April,74546.0,25.0,Cool
+Sydney Opera House,November,98928.0,20.0,Warm
+Colosseum,November,23908.0,20.0,Mild
+Banff National Park,August,,25.0,Cool
+Banff National Park,March,146299.0,30.0,Cold
+Chichen Itza,October,52756.0,,Humid
+Niagara Falls,September,116445.0,40.0,Rainy
+Chichen Itza,November,62755.0,25.0,Humid
+Chichen Itza,August,45110.0,25.0,Hot
+Eiffel Tower,December,233776.0,30.0,Cold
+Colosseum,August,96002.0,0.0,Warm
+Chichen Itza,March,232686.0,0.0,Cold
+Mount Fuji,December,91531.0,0.0,Cold
+Sydney Opera House,March,234561.0,30.0,Rainy
+Serengeti Reserve,April,175972.0,0.0,Rainy
+Yellowstone Park,January,235709.0,30.0,Cool
+Christ the Redeemer,July,53082.0,5.0,Rainy
+Banff National Park,December,194116.0,10.0,Warm
+Yellowstone Park,April,39650.0,,Cool
+Table Mountain,April,167848.0,20.0,Warm
+Grand Canyon,October,,15.0,Rainy
+Great Wall,August,17075.0,0.0,Cool
+Eiffel Tower,May,27054.0,25.0,Cool
+Colosseum,August,134744.0,,Rainy
+Blue Lagoon,August,204386.0,15.0,Cool
+Acropolis,June,177155.0,15.0,Cool
+Grand Canyon,March,13742.0,5.0,Cold
+Chichen Itza,March,18486.0,10.0,Cool
+Mount Fuji,May,194181.0,0.0,Warm
+Petra,December,113768.0,,Cool
+Grand Canyon,January,224215.0,25.0,Humid
+Blue Lagoon,December,56630.0,5.0,Rainy
+Angkor Wat,August,63463.0,0.0,Hot
+Yellowstone Park,February,176766.0,15.0,Warm
+Serengeti Reserve,September,144537.0,40.0,Cool
+Santorini Island,February,241270.0,0.0,Rainy
+Acropolis,July,41600.0,25.0,Rainy
+Petra,April,223369.0,0.0,Cool
+Table Mountain,May,65258.0,5.0,Warm
+Taj Mahal,December,101844.0,10.0,Mild
+Niagara Falls,August,188378.0,25.0,Hot
+Mount Fuji,January,19551.0,5.0,Hot
+Taj Mahal,May,142589.0,15.0,Warm
+Santorini Island,January,161604.0,0.0,Humid
+Machu Picchu,January,221562.0,40.0,Warm
+Mount Fuji,February,,,Cool
+Angkor Wat,October,145812.0,0.0,Rainy
+Eiffel Tower,March,209299.0,25.0,Cold
+Petra,September,199717.0,10.0,Cool
+Chichen Itza,May,166523.0,30.0,Warm
+Chichen Itza,August,51932.0,30.0,Rainy
+Chichen Itza,August,227019.0,40.0,Mild
+Chichen Itza,December,235890.0,25.0,Cool
+Banff National Park,June,81410.0,,Cold
+Acropolis,August,71443.0,0.0,Hot
+Banff National Park,August,55513.0,0.0,Hot
+Grand Canyon,August,76683.0,0.0,Mild
+Angkor Wat,January,8758.0,40.0,Humid
+Chichen Itza,April,53629.0,0.0,Cold
+Great Wall,February,24332.0,,Humid
+Colosseum,June,26229.0,0.0,Mild
+Yellowstone Park,May,203285.0,25.0,Cool
+Yellowstone Park,January,186297.0,,Humid
+Colosseum,June,113984.0,40.0,Warm
+Chichen Itza,September,154745.0,30.0,Warm
+Mount Fuji,November,47189.0,,Rainy
+Blue Lagoon,March,198754.0,25.0,Humid
+Angkor Wat,August,,10.0,Cool
+Table Mountain,August,74175.0,25.0,Rainy
+Grand Canyon,October,80691.0,20.0,Cool
+Yellowstone Park,August,177954.0,0.0,Cold
+Yellowstone Park,August,246081.0,5.0,Cool
+Machu Picchu,February,36715.0,40.0,Cool
+Acropolis,April,123955.0,15.0,Cool
+Petra,August,187429.0,5.0,Humid
+Sydney Opera House,October,224645.0,30.0,Rainy
+Colosseum,December,198199.0,40.0,Rainy
+Grand Canyon,April,43329.0,0.0,Cold
+Mount Fuji,December,179596.0,25.0,Cool
+Grand Canyon,July,,20.0,Hot
+Serengeti Reserve,July,,40.0,Mild
+Serengeti Reserve,May,235815.0,30.0,Cool
+Yellowstone Park,December,236763.0,10.0,Warm
+Blue Lagoon,September,59397.0,0.0,Cool
+Christ the Redeemer,January,116173.0,5.0,Humid
+Table Mountain,September,39914.0,,Cold
+Grand Canyon,April,216747.0,40.0,Mild
+Angkor Wat,April,220337.0,25.0,Mild
+Colosseum,June,21813.0,30.0,Mild
+Sydney Opera House,May,10350.0,40.0,Rainy
+Great Wall,August,181344.0,0.0,Cool
+Santorini Island,July,60767.0,20.0,Warm
+Christ the Redeemer,August,181268.0,25.0,Hot
+Colosseum,November,111725.0,10.0,Cool
+Angkor Wat,March,87391.0,,Warm
+Blue Lagoon,September,230307.0,0.0,Hot
+Chichen Itza,January,235918.0,,Warm
+Petra,August,146316.0,0.0,Cold
+Mount Fuji,February,176086.0,40.0,Cool
+Grand Canyon,January,109442.0,,Cool
+Petra,May,60474.0,25.0,Humid
+Santorini Island,December,180447.0,0.0,Warm
+Chichen Itza,June,201900.0,0.0,Cold
+Table Mountain,July,135676.0,25.0,Humid
+Taj Mahal,July,180851.0,20.0,Rainy
+Chichen Itza,February,198958.0,10.0,Warm
+Christ the Redeemer,August,238835.0,15.0,Cool
+Machu Picchu,March,248906.0,,Warm
+Sydney Opera House,May,167722.0,15.0,Cool
+Acropolis,December,80467.0,30.0,Cold
+Grand Canyon,December,,20.0,Warm
+Petra,May,21902.0,20.0,Mild
+Serengeti Reserve,January,,5.0,Mild
+Taj Mahal,December,,25.0,Cold
+Chichen Itza,July,14215.0,40.0,Humid
+Grand Canyon,November,6692.0,30.0,Mild
+Colosseum,January,131592.0,20.0,Cold
+Taj Mahal,February,199993.0,25.0,Warm
+Angkor Wat,October,178073.0,20.0,Hot
+Machu Picchu,October,145449.0,0.0,Mild
+Niagara Falls,November,220061.0,25.0,Cool
+Banff National Park,September,37154.0,40.0,Warm
+Mount Fuji,November,126171.0,10.0,Hot
+Sydney Opera House,November,,40.0,Hot
+Blue Lagoon,October,6287.0,0.0,Hot
+Banff National Park,November,107990.0,,Warm
+Taj Mahal,February,55216.0,25.0,Rainy
+Christ the Redeemer,August,207870.0,0.0,Rainy
+Yellowstone Park,February,80986.0,10.0,Mild
+Petra,September,236802.0,30.0,Cool
+Yellowstone Park,December,125537.0,30.0,Warm
+Christ the Redeemer,January,36509.0,20.0,Hot
+Eiffel Tower,May,,0.0,Rainy
+Mount Fuji,March,179108.0,40.0,Cold
+Colosseum,July,138246.0,40.0,Hot
+Blue Lagoon,October,140988.0,,Rainy
+Chichen Itza,November,81820.0,40.0,Warm
+Blue Lagoon,November,211135.0,0.0,Cold
+Grand Canyon,July,238458.0,5.0,Rainy
+Machu Picchu,December,190448.0,25.0,Mild
+Blue Lagoon,December,230082.0,20.0,Mild
+Eiffel Tower,January,48749.0,0.0,Humid
+Christ the Redeemer,June,21689.0,30.0,Hot
+Machu Picchu,January,,0.0,Cool
+Angkor Wat,August,37918.0,0.0,Mild
+Banff National Park,November,238322.0,5.0,Hot
+Machu Picchu,August,229427.0,40.0,Cold
+Petra,November,190448.0,15.0,Mild
+Colosseum,March,97710.0,30.0,Humid
+Taj Mahal,November,81691.0,30.0,Humid
+Petra,June,169142.0,15.0,Cold
+Blue Lagoon,June,18754.0,25.0,Mild
+Acropolis,February,31841.0,40.0,Warm
+Mount Fuji,May,221941.0,20.0,Humid
+Table Mountain,May,57660.0,30.0,Cold
+Great Wall,August,161536.0,15.0,Humid
+Yellowstone Park,May,34409.0,25.0,Warm
+Grand Canyon,May,29233.0,25.0,Mild
+Banff National Park,November,87109.0,20.0,Hot
+Angkor Wat,October,171203.0,25.0,Mild
+Eiffel Tower,October,27117.0,30.0,Humid
+Blue Lagoon,September,224473.0,25.0,Cold
+Chichen Itza,June,160077.0,,Mild
+Yellowstone Park,July,121719.0,0.0,Mild
+Chichen Itza,September,101375.0,0.0,Cold
+Eiffel Tower,November,11698.0,25.0,Humid
+Yellowstone Park,September,192495.0,20.0,Hot
+Sydney Opera House,May,82680.0,0.0,Cool
+Chichen Itza,January,168477.0,15.0,Cold
+Banff National Park,October,127392.0,20.0,Humid
+Great Wall,March,168897.0,,Cold
+Santorini Island,April,72079.0,20.0,Cool
+Grand Canyon,January,31909.0,,Cold
+Great Wall,March,158392.0,25.0,Mild
+Banff National Park,June,,15.0,Rainy
+Banff National Park,June,73413.0,0.0,Cold
+Great Wall,November,,25.0,Warm
+Chichen Itza,January,19653.0,30.0,Cool
+Chichen Itza,November,194951.0,15.0,Humid
+Serengeti Reserve,September,147304.0,0.0,Humid
+Eiffel Tower,December,37893.0,0.0,Humid
+Eiffel Tower,June,,20.0,Cold
+Chichen Itza,August,20680.0,5.0,Rainy
+Mount Fuji,February,155466.0,15.0,Rainy
+Serengeti Reserve,February,232819.0,5.0,Cold
+Santorini Island,March,80176.0,25.0,Rainy
+Colosseum,August,153228.0,20.0,Humid
+Grand Canyon,April,158123.0,40.0,Humid
+Niagara Falls,November,241853.0,30.0,Warm
+Niagara Falls,March,71941.0,0.0,Hot
+Acropolis,September,17241.0,5.0,Cold
+Petra,February,56992.0,30.0,Mild
+Table Mountain,May,41653.0,0.0,Humid
+Colosseum,May,31656.0,30.0,Mild
+Colosseum,October,,30.0,Humid
+Sydney Opera House,November,113878.0,40.0,Cool
+Banff National Park,July,223423.0,25.0,Rainy
+Mount Fuji,August,242274.0,15.0,Rainy
+Great Wall,August,80344.0,0.0,Hot
+Chichen Itza,April,143734.0,30.0,Cool
+Blue Lagoon,April,38603.0,15.0,Rainy
+Christ the Redeemer,December,223971.0,15.0,Hot
+Great Wall,July,236695.0,15.0,Hot
+Taj Mahal,July,201985.0,,Humid
+Serengeti Reserve,August,161558.0,10.0,Cool
+Yellowstone Park,August,113469.0,10.0,Rainy
+Eiffel Tower,April,112103.0,0.0,Cold
+Niagara Falls,September,215884.0,,Humid
+Sydney Opera House,June,32966.0,15.0,Mild
+Mount Fuji,January,,25.0,Warm
+Santorini Island,July,,40.0,Rainy
+Santorini Island,February,247333.0,0.0,Mild
+Angkor Wat,January,,0.0,Warm
+Colosseum,August,121248.0,0.0,Warm
+Great Wall,December,115653.0,15.0,Warm
+Eiffel Tower,July,,0.0,Hot
+Taj Mahal,September,14581.0,15.0,Warm
+Santorini Island,February,29069.0,,Warm
+Acropolis,March,232015.0,5.0,Humid
+Niagara Falls,September,174684.0,20.0,Cool
+Santorini Island,September,170769.0,40.0,Mild
+Angkor Wat,June,206232.0,20.0,Cold
+Blue Lagoon,June,100607.0,25.0,Hot
+Petra,January,86479.0,0.0,Rainy
+Mount Fuji,March,,15.0,Cool
+Christ the Redeemer,September,,40.0,Cool
+Yellowstone Park,February,220267.0,15.0,Cold
+Blue Lagoon,January,133527.0,,Warm
+Banff National Park,March,42944.0,40.0,Warm
+Angkor Wat,March,249092.0,40.0,Humid
+Blue Lagoon,October,105354.0,5.0,Warm
+Santorini Island,January,,20.0,Hot
+Great Wall,December,108897.0,10.0,Cold
+Petra,March,99900.0,0.0,Humid
+Eiffel Tower,April,115341.0,40.0,Cold
+Machu Picchu,November,249181.0,5.0,Mild
+Chichen Itza,October,74523.0,30.0,Rainy
+Santorini Island,December,35917.0,0.0,Mild
+Mount Fuji,April,217935.0,25.0,Cool
+Banff National Park,April,11171.0,15.0,Cold
+Petra,February,239498.0,25.0,Cold
+Santorini Island,July,23538.0,30.0,Hot
+Colosseum,November,233013.0,25.0,Cool
+Great Wall,September,,0.0,Cool
+Angkor Wat,January,163681.0,15.0,Rainy
+Niagara Falls,October,54959.0,30.0,Humid
+Angkor Wat,December,105134.0,,Cool
+Santorini Island,December,114461.0,20.0,Warm
+Great Wall,June,130715.0,15.0,Cold
+Taj Mahal,October,,0.0,Humid
+Table Mountain,July,39982.0,,Warm
+Machu Picchu,August,10036.0,25.0,Humid
+Machu Picchu,May,69604.0,20.0,Rainy
+Acropolis,March,40119.0,15.0,Cold
+Mount Fuji,August,65136.0,0.0,Mild
+Angkor Wat,December,189577.0,0.0,Cool
+Serengeti Reserve,September,113992.0,10.0,Hot
+Great Wall,October,82357.0,20.0,Warm
+Great Wall,November,122919.0,10.0,Warm
+Taj Mahal,December,105077.0,30.0,Mild
+Serengeti Reserve,June,247351.0,30.0,Warm
+Banff National Park,January,29394.0,10.0,Mild
+Machu Picchu,May,154897.0,15.0,Cool
+Blue Lagoon,January,167258.0,0.0,Cold
+Eiffel Tower,December,149728.0,40.0,Rainy
+Table Mountain,February,77824.0,,Humid
+Petra,June,196802.0,5.0,Humid
+Blue Lagoon,December,200716.0,30.0,Mild
+Sydney Opera House,February,7111.0,20.0,Warm
+Serengeti Reserve,May,67585.0,5.0,Cold
+Sydney Opera House,February,192386.0,0.0,Warm
+Banff National Park,April,78993.0,,Cold
+Angkor Wat,January,,40.0,Hot
+Colosseum,June,,40.0,Humid
+Mount Fuji,May,120187.0,15.0,Warm
+Blue Lagoon,January,208268.0,5.0,Cool
+Banff National Park,November,129627.0,,Cool
+Sydney Opera House,June,,0.0,Warm
+Yellowstone Park,October,215086.0,5.0,Cool
+Angkor Wat,August,14682.0,5.0,Warm
+Banff National Park,May,113071.0,40.0,Hot
+Blue Lagoon,January,143263.0,30.0,Mild
+Angkor Wat,March,72585.0,0.0,Humid
+Taj Mahal,February,,0.0,Mild
+Machu Picchu,January,,30.0,Cold
+Chichen Itza,January,200148.0,10.0,Mild
+Banff National Park,November,233419.0,20.0,Mild
+Machu Picchu,August,149487.0,30.0,Cool
+Niagara Falls,October,91171.0,20.0,Cold
+Niagara Falls,November,151665.0,0.0,Cold
+Santorini Island,April,69421.0,40.0,Warm
+Taj Mahal,May,106845.0,0.0,Rainy
+Table Mountain,May,,15.0,Cold
+Grand Canyon,August,,25.0,Mild
+Sydney Opera House,July,91472.0,20.0,Cold
+Acropolis,September,147581.0,15.0,Warm
+Blue Lagoon,June,151840.0,0.0,Humid
+Angkor Wat,February,94655.0,0.0,Hot
+Blue Lagoon,February,192157.0,10.0,Warm
+Grand Canyon,July,78060.0,15.0,Hot
+Machu Picchu,October,235552.0,,Mild
+Santorini Island,November,202499.0,0.0,Cool
+Table Mountain,August,27586.0,10.0,Hot
+Table Mountain,December,114925.0,20.0,Cool
+Grand Canyon,June,109057.0,30.0,Cold
+Blue Lagoon,October,8052.0,30.0,Rainy
+Grand Canyon,October,190253.0,10.0,Mild
+Great Wall,December,84892.0,,Hot
+Niagara Falls,January,86764.0,30.0,Mild
+Niagara Falls,June,95800.0,5.0,Rainy
+Mount Fuji,January,85312.0,40.0,Humid
+Christ the Redeemer,June,65650.0,10.0,Rainy
+Grand Canyon,July,242297.0,,Mild
+Mount Fuji,February,197352.0,0.0,Mild
+Mount Fuji,May,122177.0,15.0,Cold
+Colosseum,October,130882.0,15.0,Hot
+Banff National Park,August,113691.0,0.0,Hot
+Taj Mahal,March,236202.0,15.0,Cold
+Christ the Redeemer,July,82858.0,0.0,Cold
+Eiffel Tower,February,34281.0,20.0,Cold
+Sydney Opera House,March,7948.0,0.0,Cool
+Taj Mahal,June,245838.0,10.0,Humid
+Petra,October,175443.0,15.0,Hot
+Santorini Island,January,162204.0,5.0,Rainy
+Niagara Falls,July,171022.0,0.0,Hot
+Blue Lagoon,December,222549.0,15.0,Cold
+Banff National Park,February,37293.0,5.0,Cool
+Niagara Falls,November,160139.0,0.0,Mild
+Grand Canyon,September,173846.0,20.0,Hot
+Grand Canyon,September,112948.0,25.0,Cool
+Santorini Island,March,243075.0,25.0,Humid
+Taj Mahal,January,74114.0,25.0,Cold
+Yellowstone Park,August,119519.0,,Rainy
+Banff National Park,January,59623.0,40.0,Hot
+Christ the Redeemer,September,,,Cool
+Grand Canyon,May,64037.0,0.0,Warm
+Christ the Redeemer,October,116393.0,0.0,Mild
+Santorini Island,September,37166.0,30.0,Cold
+Taj Mahal,October,51711.0,0.0,Humid
+Grand Canyon,June,,0.0,Hot
+Christ the Redeemer,March,188252.0,0.0,Humid
+Table Mountain,August,191032.0,,Hot
+Sydney Opera House,October,56888.0,25.0,Warm
+Colosseum,November,85669.0,0.0,Warm
+Angkor Wat,January,209053.0,30.0,Humid
+Petra,April,197414.0,,Rainy
+Santorini Island,October,216304.0,30.0,Warm
+Sydney Opera House,June,140550.0,15.0,Cool
+Christ the Redeemer,March,37141.0,20.0,Cold
+Grand Canyon,June,155489.0,30.0,Rainy
+Chichen Itza,January,214665.0,20.0,Cold
+Chichen Itza,May,28195.0,0.0,Warm
+Christ the Redeemer,January,168038.0,40.0,Rainy
+Grand Canyon,February,,25.0,Mild
+Niagara Falls,November,226188.0,25.0,Warm
+Blue Lagoon,June,151912.0,20.0,Hot
+Mount Fuji,May,39975.0,5.0,Mild
+Colosseum,January,231818.0,,Cool
+Petra,March,42510.0,10.0,Cool
+Colosseum,March,27129.0,40.0,Warm
+Mount Fuji,December,84086.0,20.0,Rainy
+Angkor Wat,November,194880.0,25.0,Rainy
+Chichen Itza,November,,0.0,Rainy
+Great Wall,February,116213.0,15.0,Rainy
+Santorini Island,October,,40.0,Mild
+Angkor Wat,October,202784.0,5.0,Warm
+Taj Mahal,November,131435.0,5.0,Cool
+Petra,May,84687.0,5.0,Mild
+Yellowstone Park,March,34932.0,5.0,Cold
+Santorini Island,September,,,Warm
+Machu Picchu,December,79958.0,40.0,Mild
+Sydney Opera House,September,212631.0,0.0,Warm
+Eiffel Tower,August,178411.0,0.0,Cool
+Angkor Wat,March,39972.0,30.0,Hot
+Niagara Falls,November,21278.0,0.0,Hot
+Taj Mahal,July,80005.0,15.0,Rainy
+Blue Lagoon,March,181626.0,20.0,Cold
+Eiffel Tower,November,106257.0,0.0,Mild
+Banff National Park,February,38599.0,0.0,Hot
+Yellowstone Park,April,121681.0,5.0,Cold
+Angkor Wat,February,84744.0,,Mild
+Santorini Island,October,217707.0,20.0,Cold
+Santorini Island,March,140108.0,25.0,Cool
+Angkor Wat,November,45612.0,,Humid
+Colosseum,August,50988.0,25.0,Cold
+Yellowstone Park,August,,25.0,Warm
+Mount Fuji,January,,0.0,Mild
+Petra,October,168441.0,25.0,Rainy
+Banff National Park,March,20621.0,0.0,Humid
+Niagara Falls,July,206122.0,20.0,Mild
+Colosseum,May,42396.0,0.0,Mild
+Serengeti Reserve,July,181650.0,5.0,Warm
+Petra,June,43025.0,0.0,Mild
+Christ the Redeemer,August,5425.0,30.0,Cool
+Petra,April,98369.0,30.0,Humid
+Sydney Opera House,November,247873.0,40.0,Mild
+Table Mountain,March,27329.0,20.0,Mild
+Eiffel Tower,May,77439.0,15.0,Rainy
+Christ the Redeemer,December,38339.0,0.0,Mild
+Serengeti Reserve,December,61400.0,10.0,Cool
+Mount Fuji,August,34239.0,20.0,Warm
+Serengeti Reserve,April,121694.0,25.0,Cold
+Great Wall,August,234513.0,5.0,Cold
+Banff National Park,May,247911.0,40.0,Rainy
+Sydney Opera House,July,152665.0,30.0,Rainy
+Eiffel Tower,May,,30.0,Humid
+Angkor Wat,April,,30.0,Rainy
+Taj Mahal,June,130449.0,,Hot
+Acropolis,July,44978.0,15.0,Cool
+Chichen Itza,July,69467.0,40.0,Rainy
+Acropolis,July,,15.0,Humid
+Christ the Redeemer,November,183754.0,30.0,Hot
+Table Mountain,October,157955.0,0.0,Rainy
+Christ the Redeemer,April,206427.0,5.0,Cold
+Chichen Itza,April,73546.0,25.0,Warm
+Machu Picchu,September,24665.0,30.0,Cold
+Angkor Wat,December,221751.0,30.0,Cool
+Great Wall,March,29792.0,15.0,Hot
+Banff National Park,May,144525.0,0.0,Hot
+Machu Picchu,April,104700.0,40.0,Cold
+Mount Fuji,April,108149.0,5.0,Warm
+Great Wall,June,54928.0,15.0,Warm
+Table Mountain,December,226580.0,15.0,Cold
+Yellowstone Park,December,,0.0,Cold
+Machu Picchu,January,88755.0,0.0,Mild
+Petra,December,228288.0,30.0,Rainy
+Table Mountain,June,31490.0,20.0,Mild
+Table Mountain,September,158316.0,25.0,Cold
+Chichen Itza,April,173405.0,5.0,Hot
+Petra,December,,0.0,Cool
+Machu Picchu,August,160378.0,30.0,Hot
+Christ the Redeemer,November,49460.0,20.0,Hot
+Table Mountain,January,102512.0,0.0,Humid
+Angkor Wat,April,18713.0,40.0,Warm
+Mount Fuji,November,157473.0,15.0,Warm
+Niagara Falls,December,214717.0,0.0,Hot
+Banff National Park,January,105548.0,15.0,Humid
+Mount Fuji,December,147734.0,25.0,Warm
+Grand Canyon,January,33079.0,5.0,Cold
+Christ the Redeemer,May,195331.0,10.0,Rainy
+Yellowstone Park,August,160685.0,30.0,Warm
+Niagara Falls,February,,30.0,Mild
+Angkor Wat,June,214334.0,15.0,Rainy
+Colosseum,February,124226.0,,Hot
+Acropolis,July,151595.0,0.0,Cold
+Grand Canyon,July,,5.0,Hot
+Petra,September,70333.0,0.0,Rainy
+Mount Fuji,December,155496.0,30.0,Rainy
+Mount Fuji,April,19589.0,20.0,Hot
+Mount Fuji,January,205405.0,15.0,Rainy
+Serengeti Reserve,August,214481.0,10.0,Humid
+Chichen Itza,October,148665.0,5.0,Rainy
+Banff National Park,January,56021.0,15.0,Rainy
+Blue Lagoon,February,220570.0,,Mild
+Chichen Itza,July,124712.0,0.0,Hot
+Taj Mahal,November,173073.0,,Humid
+Acropolis,July,191786.0,25.0,Cool
+Sydney Opera House,November,,,Warm
+Blue Lagoon,June,15832.0,15.0,Hot
+Machu Picchu,December,128738.0,0.0,Hot
+Yellowstone Park,May,83424.0,,Humid
+Acropolis,August,72637.0,10.0,Mild
+Colosseum,July,31615.0,30.0,Hot
+Niagara Falls,February,84337.0,10.0,Rainy
+Santorini Island,June,210806.0,,Warm
+Chichen Itza,February,237451.0,10.0,Rainy
+Yellowstone Park,August,35143.0,0.0,Humid
+Petra,February,242653.0,0.0,Humid
+Table Mountain,January,73194.0,20.0,Warm
+Petra,February,58123.0,5.0,Hot
+Yellowstone Park,January,82382.0,25.0,Warm
+Mount Fuji,December,60668.0,30.0,Cool
+Colosseum,January,133131.0,20.0,Warm
+Acropolis,August,98328.0,10.0,Hot
+Santorini Island,April,240342.0,10.0,Mild
+Angkor Wat,August,118506.0,0.0,Warm
+Grand Canyon,January,,30.0,Cool
+Angkor Wat,June,102376.0,0.0,Cool
+Grand Canyon,August,81810.0,25.0,Humid
+Machu Picchu,December,245949.0,30.0,Warm
+Eiffel Tower,August,167329.0,25.0,Cool
+Christ the Redeemer,November,247340.0,10.0,Warm
+Grand Canyon,May,30065.0,5.0,Mild
+Santorini Island,August,151165.0,15.0,Mild
+Colosseum,July,183808.0,,Cold
+Yellowstone Park,April,154494.0,0.0,Cold
+Petra,January,,0.0,Rainy
+Sydney Opera House,May,22897.0,30.0,Mild
+Taj Mahal,February,80540.0,40.0,Cool
+Mount Fuji,March,6656.0,10.0,Cool
+Chichen Itza,October,,,Mild
+Taj Mahal,March,241230.0,5.0,Cool
+Christ the Redeemer,February,52448.0,25.0,Hot
+Santorini Island,September,25174.0,20.0,Rainy
+Petra,June,163867.0,0.0,Hot
+Taj Mahal,March,174079.0,30.0,Rainy
+Table Mountain,December,100356.0,15.0,Mild
+Mount Fuji,March,138444.0,10.0,Rainy
+Christ the Redeemer,September,,0.0,Mild
+Machu Picchu,March,237589.0,25.0,Warm
+Taj Mahal,March,53540.0,20.0,Mild
+Sydney Opera House,February,118003.0,30.0,Cold
+Angkor Wat,July,225945.0,0.0,Cold
+Niagara Falls,May,,0.0,Cool
+Santorini Island,September,10737.0,5.0,Humid
+Colosseum,February,176955.0,40.0,Mild
+Acropolis,December,,15.0,Humid
+Petra,April,185788.0,10.0,Hot
+Acropolis,May,24185.0,20.0,Cold
+Great Wall,August,27133.0,5.0,Cool
+Eiffel Tower,October,202856.0,25.0,Cold
+Blue Lagoon,March,59795.0,25.0,Cool
+Blue Lagoon,June,,30.0,Humid
+Banff National Park,May,93279.0,0.0,Mild
+Christ the Redeemer,October,173861.0,25.0,Humid
+Grand Canyon,October,13243.0,5.0,Warm
+Christ the Redeemer,June,,20.0,Warm
+Eiffel Tower,November,23197.0,25.0,Hot
+Angkor Wat,January,,20.0,Warm
+Petra,January,238792.0,10.0,Hot
+Grand Canyon,October,202261.0,15.0,Cold
+Serengeti Reserve,June,58654.0,0.0,Rainy
+Serengeti Reserve,July,86370.0,10.0,Warm
+Table Mountain,October,214320.0,10.0,Rainy
+Santorini Island,February,123082.0,5.0,Cool
+Niagara Falls,September,101314.0,10.0,Hot
+Colosseum,September,114368.0,40.0,Mild
+Christ the Redeemer,June,190497.0,30.0,Mild
+Mount Fuji,August,89225.0,,Warm
+Eiffel Tower,June,66253.0,0.0,Mild
+Angkor Wat,March,194715.0,15.0,Humid
+Acropolis,August,,10.0,Cold
+Niagara Falls,June,21799.0,0.0,Warm
+Petra,November,33728.0,0.0,Cool
+Acropolis,May,,0.0,Cool
+Mount Fuji,October,163774.0,30.0,Rainy
+Santorini Island,September,236491.0,40.0,Humid
+Taj Mahal,January,165206.0,20.0,Cold
+Taj Mahal,February,35583.0,25.0,Humid
+Christ the Redeemer,June,202189.0,5.0,Mild
+Angkor Wat,January,164966.0,25.0,Mild
+Table Mountain,December,90598.0,15.0,Rainy
+Grand Canyon,July,75493.0,10.0,Warm
+Serengeti Reserve,September,209729.0,,Mild
+Taj Mahal,August,,15.0,Humid
+Sydney Opera House,August,10059.0,30.0,Humid
+Petra,October,145415.0,30.0,Humid
+Christ the Redeemer,February,94617.0,15.0,Cold
+Great Wall,October,23825.0,,Cold
+Yellowstone Park,December,224487.0,30.0,Mild
+Serengeti Reserve,November,90765.0,10.0,Warm
+Angkor Wat,January,107561.0,40.0,Humid
+Acropolis,December,242739.0,,Hot
